@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'https://secure-note-app-backend.onrender.com';
 
 let state = {
   token: localStorage.getItem('token') || null,
